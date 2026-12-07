@@ -1,0 +1,7 @@
+{
+  "http_url": "https://wttr.in/Barnaul?format=3",
+  "ftp":  {"host": "ftp.example.com", "port": 21,  "user": "login",
+           "password": "pass", "dir": "/upload"},
+  "smtp": {"host": "smtp.example.com", "port": 587, "user": "login",
+           "password": "pass", "to": "teacher@example.com"}
+}
